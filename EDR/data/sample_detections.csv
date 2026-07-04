@@ -1,0 +1,4 @@
+DetectDate_UTC_readable,LastUpdate_UTC_readable,SeverityName,Objective,Tactic,Technique,Name,PatternDispositionDescription,Status,Resolution,Hostname,UserName,ProductType,FileName,FalconHostLink
+2025-01-12T08:30:00Z,2025-01-12T10:00:00Z,High,Falcon Detection Method,Credential Access,Credential Dumping,CredentialHarvesting,Process killed,closed,True Positive,SERVER-WEB01,svc-web,Server,mimikatz.exe,https://falcon.crowdstrike.com/detections/example1
+2025-01-14T16:45:00Z,2025-01-14T17:30:00Z,Medium,Falcon Detection Method,Execution,Malicious Script,SuspiciousPowerShell,Operation blocked,in_progress,,DESKTOP-001,jdoe,Workstation,powershell.exe,https://falcon.crowdstrike.com/detections/example2
+2025-01-15T02:10:00Z,2025-01-15T03:00:00Z,Critical,Falcon Detection Method,Lateral Movement,Remote Services,SuspiciousRemoteExec,Process killed,in_progress,,LINUX-DB01,root,Server,ssh,https://falcon.crowdstrike.com/detections/example3
